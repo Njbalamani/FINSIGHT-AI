@@ -19,27 +19,51 @@ FinSight AI is a full-stack compliance intelligence platform for transaction mon
 
 ## Table of Contents
 
-- [Overview](#overview)
-- [Key Features](#key-features)
-- [Architecture](#architecture)
-- [AML Detection Pipeline](#aml-detection-pipeline)
-- [Machine Learning Lifecycle](#machine-learning-lifecycle)
-- [Data Model](#data-model)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Environment Variables](#environment-variables)
-- [Default Demo Accounts](#default-demo-accounts)
-- [Running the Application](#running-the-application)
-- [Testing and Verification](#testing-and-verification)
-- [API Overview](#api-overview)
-- [Analyst Console Pages](#analyst-console-pages)
-- [Security and Responsible Use](#security-and-responsible-use)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [License](#license)
-- [Author](#author)
+### Platform
+
+| # | Section | Description |
+| :--: | --- | --- |
+| 01 | [Overview](#overview) | Platform purpose, workflow, and scope |
+| 02 | [Key Features](#key-features) | Compliance, AI/ML, operations, and security capabilities |
+
+### Architecture and Design
+
+| # | Section | Description |
+| :--: | --- | --- |
+| 03 | [Architecture](#architecture) | System layers and component interaction |
+| 04 | [AML Detection Pipeline](#aml-detection-pipeline) | Transaction monitoring and alert escalation flow |
+| 05 | [Machine Learning Lifecycle](#machine-learning-lifecycle) | Training, versioning, scoring, and explainability |
+| 06 | [Data Model](#data-model) | Core entity relationships |
+| 07 | [Tech Stack](#tech-stack) | Backend, frontend, ML, and infrastructure choices |
+
+### Getting Started
+
+| # | Section | Description |
+| :--: | --- | --- |
+| 08 | [Project Structure](#project-structure) | Repository layout and module responsibilities |
+| 09 | [Prerequisites](#prerequisites) | Required tools and minimum versions |
+| 10 | [Installation](#installation) | Step-by-step local setup |
+| 11 | [Environment Variables](#environment-variables) | Configuration reference |
+| 12 | [Default Demo Accounts](#default-demo-accounts) | Seeded synthetic credentials |
+| 13 | [Running the Application](#running-the-application) | Common development and service commands |
+
+### Usage and Reference
+
+| # | Section | Description |
+| :--: | --- | --- |
+| 14 | [Testing and Verification](#testing-and-verification) | Automated tests, checks, and build validation |
+| 15 | [API Overview](#api-overview) | REST endpoint map by domain |
+| 16 | [Analyst Console Pages](#analyst-console-pages) | Frontend page reference |
+
+### Governance
+
+| # | Section | Description |
+| :--: | --- | --- |
+| 17 | [Security and Responsible Use](#security-and-responsible-use) | Safety, compliance, and deployment notes |
+| 18 | [Roadmap](#roadmap) | Planned improvements and integrations |
+| 19 | [Contributing](#contributing) | Contribution and review workflow |
+| 20 | [License](#license) | MIT license terms |
+| 21 | [Author](#author) | Maintainer and contact details |
 
 ---
 
